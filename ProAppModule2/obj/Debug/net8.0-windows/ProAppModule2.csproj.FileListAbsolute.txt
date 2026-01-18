@@ -1,0 +1,17 @@
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\bin\Debug\net8.0-windows\ProAppModule2.deps.json
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\bin\Debug\net8.0-windows\ProAppModule2.dll
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\bin\Debug\net8.0-windows\ProAppModule2.pdb
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2.csproj.AssemblyReference.cache
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2.AssemblyInfoInputs.cache
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2.AssemblyInfo.cs
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2.csproj.CoreCompileInputs.cache
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2.dll
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\refint\ProAppModule2.dll
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2.pdb
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ref\ProAppModule2.dll
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\Dockpane1.g.cs
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2_MarkupCompile.cache
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2_MarkupCompile.lref
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\Dockpane1.baml
+C:\Users\bre\source\repos\ProAppModule2\ProAppModule2\obj\Debug\net8.0-windows\ProAppModule2.g.resources
